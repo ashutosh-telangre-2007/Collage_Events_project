@@ -14,7 +14,7 @@ services:
 
     environment:
       MYSQL_ROOT_PASSWORD: ash123
-      MYSQL_DATABASE: COLLAGE_EVENT
+      MYSQL_DATABASE: COLLEGE_EVENT
 
     ports:
       - "3606:3306"
