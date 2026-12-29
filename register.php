@@ -8,10 +8,10 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 
 // DATABASE CONNECTION
 
-$host = "localhost";
+$host = "db";
 $username = "root";
-$password = "";
-$database = "college_events";
+$password = "ash123";
+$database = "COLLAGE_EVENT";
 
 $conn = new mysqli(
     $host,
