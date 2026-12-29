@@ -121,7 +121,7 @@ $conn->close();
 
             <br>
 
-            <a href="frontend.html">
+            <a href="index.html">
                 <button class="main-btn">
                     Back to Home
                 </button>
