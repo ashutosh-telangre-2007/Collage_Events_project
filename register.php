@@ -11,7 +11,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 $host = "db";
 $username = "root";
 $password = "ash123";
-$database = "COLLAGE_EVENT";
+$database = "COLLEGE_EVENT";
 
 $conn = new mysqli(
     $host,
