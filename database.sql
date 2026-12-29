@@ -1,5 +1,5 @@
 
-CREATE DATABASE college_events;
+CREATE DATABASE COLLEGE_EVENT;
 
 USE college_events;
 
