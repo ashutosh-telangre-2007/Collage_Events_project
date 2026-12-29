@@ -1,7 +1,7 @@
 
 CREATE DATABASE COLLEGE_EVENT;
 
-USE college_events;
+USE COLLEGE_EVENT;
 
 CREATE TABLE registrations (
     registration_id INT AUTO_INCREMENT PRIMARY KEY,
