@@ -57,13 +57,13 @@ College-Event-Registration/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ashutosh-telangre-2007/Collage_Events_project.git
 ```
 
 ### 2. Navigate to Project Directory
 
 ```bash
-cd College-Event-Registration
+cd College_Events_project
 ```
 
 ### 3. Build and Start Containers
