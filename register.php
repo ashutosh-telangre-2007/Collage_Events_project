@@ -20,6 +20,28 @@ $conn = new mysqli(
     $database
 );
 
+if ($conn->connect_error) {
+    die("Database connection failed: " . $conn->connect_error);
+}
+
+$sql = "CREATE TABLE IF NOT EXISTS registrations (
+    registration_id INT AUTO_INCREMENT PRIMARY KEY,
+    student_name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    mobile VARCHAR(10) NOT NULL,
+    college VARCHAR(150) NOT NULL,
+    course VARCHAR(50) NOT NULL,
+    year VARCHAR(20) NOT NULL,
+    roll_number VARCHAR(30) NOT NULL,
+    event_name VARCHAR(100) NOT NULL,
+    registration_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+)";
+
+if (!$conn->query($sql)) {
+    die("Table creation failed: " . $conn->error);
+}
+
+
 $conn->set_charset("utf8mb4");
 
 // ACCEPT FORM DATA
