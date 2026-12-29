@@ -1,0 +1,638 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --maroon: #641526;
+    --dark-maroon: #350914;
+    --gold: #e9b949;
+    --saffron: #e87917;
+    --cream: #fff7e8;
+    --white: #ffffff;
+    --text: #40291f;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cream);
+    background-image:
+        radial-gradient(circle at 10px 10px,
+            #d6a54525 2px,
+            transparent 3px);
+    background-size: 25px 25px;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: linear-gradient(120deg,
+            #350914,
+            #641526,
+            #8c2636);
+
+    color: var(--gold);
+    padding: 20px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    border-bottom: 4px solid var(--gold);
+
+    box-shadow: 0 5px 20px #35091435;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo span {
+    font-size: 48px;
+    filter: drop-shadow(0 0 8px #e9b94970);
+}
+
+.logo h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: #ffe6a1;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #ffdb9e;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: #ffffff10;
+    color: #ffe4a3;
+
+    border: 1px solid #e9b94980;
+    border-radius: 30px;
+
+    padding: 10px 22px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+nav button:hover {
+    background: var(--gold);
+    color: var(--dark-maroon);
+
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #e9b94950;
+}
+
+/* =========================
+   PAGE CONTROL
+========================= */
+
+.page {
+    display: none;
+    min-height: 75vh;
+}
+
+.page.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    text-align: center;
+    padding: 110px 20px;
+
+    background: linear-gradient(135deg,
+            #350914 0%,
+            #641526 35%,
+            #a33825 70%,
+            #d67819 100%);
+
+    color: white;
+
+    border-bottom: 6px double var(--gold);
+}
+
+/* Decorative traditional pattern */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        repeating-radial-gradient(circle at 0% 50%,
+            transparent 0px,
+            transparent 18px,
+            #ffd77a25 19px,
+            transparent 21px);
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 15px;
+
+    border: 1px solid #f8cf6b80;
+    border-radius: 5px;
+
+    pointer-events: none;
+}
+
+.sanskrit {
+    font-family: Georgia, serif;
+    color: #ffda82;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+
+    font-size: clamp(38px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.2;
+
+    color: #ffe5a0;
+
+    text-shadow: 0 4px 12px #00000050;
+
+    margin-bottom: 18px;
+}
+
+.hero h3 {
+    font-size: clamp(20px, 3vw, 30px);
+    font-weight: 500;
+
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   MAIN BUTTONS
+========================= */
+
+.main-btn,
+.submit-btn {
+    background: linear-gradient(135deg,
+            #ffdc80,
+            #e9b949,
+            #d38b22);
+
+    color: var(--dark-maroon);
+
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px #00000025;
+
+    transition: all 0.3s ease;
+}
+
+.main-btn:hover,
+.submit-btn:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 22px #d38b2260;
+}
+
+/* =========================
+   CONTENT CONTAINER
+========================= */
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+.section-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(28px, 4vw, 42px);
+
+    text-align: center;
+    color: var(--maroon);
+
+    margin-bottom: 35px;
+}
+
+.section-title::after {
+    content: "◆";
+    display: block;
+
+    color: var(--saffron);
+    font-size: 18px;
+
+    width: 150px;
+    margin: 10px auto 0;
+
+    border-bottom: 2px solid var(--gold);
+}
+
+/* =========================
+   ABOUT COLLEGE
+========================= */
+
+.about-card {
+    background: linear-gradient(145deg,
+            #ffffff,
+            #fff0d3);
+
+    border: 1px solid #d8ad55;
+    border-left: 6px solid var(--maroon);
+
+    border-radius: 16px;
+    padding: 30px;
+
+    box-shadow: 0 8px 25px #64152612;
+}
+
+.about-card p {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* =========================
+   EVENT GRID
+========================= */
+
+.event-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 28px;
+}
+
+/* =========================
+   EVENT CARDS
+========================= */
+
+.event-card {
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(160deg,
+            #ffffff,
+            #fff3dc);
+
+    border: 1px solid #d8ad55;
+    border-radius: 20px;
+
+    padding: 35px 25px;
+    text-align: center;
+
+    box-shadow: 0 8px 22px #64152615;
+
+    transition: all 0.35s ease;
+}
+
+/* Golden top border */
+
+.event-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 7px;
+
+    background: linear-gradient(90deg,
+            #641526,
+            #e87917,
+            #e9b949,
+            #641526);
+}
+
+.event-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 30px #64152625;
+    border-color: var(--saffron);
+}
+
+.event-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 85px;
+    height: 85px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg,
+            #ffe5a5,
+            #f4bd59);
+
+    font-size: 40px;
+
+    border: 3px solid #fff8e8;
+    box-shadow: 0 0 0 2px #d8ad55;
+}
+
+.event-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 23px;
+
+    color: var(--maroon);
+    margin-bottom: 10px;
+}
+
+.event-card p {
+    font-size: 15px;
+    color: #634b3c;
+}
+
+.category {
+    display: inline-block;
+
+    background: #fce5bd;
+    color: #8a4110 !important;
+
+    border-radius: 20px;
+
+    padding: 5px 15px;
+    margin: 15px 0;
+
+    font-size: 12px !important;
+    font-weight: 600;
+}
+
+.event-card button {
+    display: block;
+
+    width: 100%;
+
+    background: linear-gradient(135deg,
+            #641526,
+            #922b3e);
+
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 12px 20px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.event-card button:hover {
+    background: linear-gradient(135deg,
+            #d96812,
+            #e9a52b);
+
+    transform: scale(1.03);
+}
+
+/* =========================
+   REGISTRATION FORM
+========================= */
+
+.registration-form {
+    max-width: 650px;
+    margin: auto;
+
+    background: linear-gradient(145deg,
+            #ffffff,
+            #fff5e3);
+
+    border: 2px solid #d8ad55;
+    border-radius: 22px;
+
+    padding: 40px;
+
+    box-shadow: 0 12px 35px #64152620;
+}
+
+.registration-form label {
+    display: block;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    color: var(--maroon);
+
+    margin-bottom: 7px;
+}
+
+.registration-form input,
+.registration-form select {
+    width: 100%;
+
+    padding: 14px 16px;
+    margin-bottom: 20px;
+
+    background: #fffdf8;
+
+    border: 1px solid #d9c09a;
+    border-radius: 10px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+
+    color: var(--text);
+
+    transition: all 0.3s ease;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+    outline: none;
+
+    border-color: var(--saffron);
+
+    box-shadow: 0 0 0 3px #e8791725;
+
+    background: white;
+}
+
+.registration-form input::placeholder {
+    color: #9c8a7c;
+}
+
+.submit-btn {
+    width: 100%;
+
+    background: linear-gradient(135deg,
+            #641526,
+            #9b293a);
+
+    color: #ffe5a0;
+
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg,
+            #922b3e,
+            #d96812);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: linear-gradient(120deg,
+            #350914,
+            #641526);
+
+    color: #ffe5a0;
+
+    text-align: center;
+    padding: 35px 20px;
+
+    border-top: 5px double var(--gold);
+}
+
+footer h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo h2 {
+        font-size: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav button {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 70px 25px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .sanskrit {
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 30px 15px;
+    }
+
+    .registration-form {
+        padding: 22px;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+}
