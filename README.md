@@ -35,7 +35,7 @@ Docker is used to containerize the application and database.
 ## 📂 Project Structure
 
 ```text
-College-Event-Registration/
+College_Event_project/
 │
 ├── index.html
 ├── style.css
